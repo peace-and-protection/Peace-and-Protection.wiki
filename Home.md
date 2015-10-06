@@ -4,6 +4,19 @@ Welcome to Peace and Protection. Pai had to change priorities and most likely wi
 Because PnP is Pai's work and something she was very proud of, and the fact that she's probably not coming back to work on it, the script will not evolve beyond what it is. We will attempt to fix the bugs that come along, and try to make it work, but there will be no new features.
 If we add something or make a new feature, it will be released as separate downloadable addons, but it will not be shipped with the main script archive.
 
+# How to install
+
+You need mIRC to run Peace and Protection. Get it [here](http://www.mirc.com/get.html)
+
+* Download the latest release;
+* Unzip;
+* Copy the folders and files to your %appdata%\mIRC directory (create it if it doesn't exist)
+* Start mIRC;
+* Type the following in the status window: `/load -rs script\first.mrc`
+* Answer Yes to the _Run initialization commands_ warning;
+* Enjoy and thank pai!
+
+P.S.: [Need pictures?](http://stpircscrim.blogspot.nl/p/blog-page_10.html)
 # Support
 [Forum](http://www.kristshell.net/pnp/forum/)
 
