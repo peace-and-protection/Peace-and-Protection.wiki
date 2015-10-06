@@ -8,7 +8,7 @@ If we add something or make a new feature, it will be released as separate downl
 
 You need mIRC to run Peace and Protection. Get it [here](http://www.mirc.com/get.html)
 
-* Download the latest release;
+* Download the latest PnP release [here](https://github.com/solbu/Peace-and-Protection/releases);
 * Unzip;
 * Copy the folders and files to your %appdata%\mIRC directory (create it if it doesn't exist)
 * Start mIRC;
