@@ -1,5 +1,3 @@
-# I'm looking for...
-
 Q: A dark theme such as found in NoNameScript or nbs-irc?   
 A: [Check our themes repository](https://github.com/solbu/Peace-and-Protection/tree/themes) and download all or one you like.
 
