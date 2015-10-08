@@ -1,3 +1,6 @@
+Q: Screenshots?  
+A: Some screenshots are available [here](http://stpircscrim.blogspot.nl/2015/10/exploring-peace-and-protection-422-part.html).
+
 Q: A dark theme such as found in NoNameScript or nbs-irc?   
 A: [Check the themes repository](https://github.com/solbu/Peace-and-Protection/tree/themes) and download all or one you like.
 
