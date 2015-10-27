@@ -10,8 +10,8 @@ You need mIRC to run Peace and Protection. Get it [here](http://www.mirc.com/get
 
 * Download the latest PnP release [here](https://github.com/solbu/Peace-and-Protection/releases);
 * Unzip;
-* Copy the folders and files to your %appdata%\mIRC directory (create it if it doesn't exist)
-* Start mIRC;
+* Copy the folders and files to your %appdata%\mIRC directory (Create it if it doesn't exist; If you don't know the path of %appdata%, don't worry you can type %appdata% into the address bar in Windows Explorer!)
+* Start mIRC; 
 * Type the following in the status window: `/load -rs script\first.mrc`
 * Answer Yes to the _Run initialization commands_ warning;
 * Enjoy and thank pai!
