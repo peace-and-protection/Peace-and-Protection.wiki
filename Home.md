@@ -16,7 +16,6 @@ You need mIRC to run Peace and Protection. Get it [here](http://www.mirc.com/get
 * Answer Yes to the _Run initialization commands_ warning;
 * Enjoy and thank pai!
 
-P.S.: [Need pictures?](http://www.stpircscrim.org/index.php/howto-03-11-2015/79-how-to-install-peace-and-protection-4-22-for-mirc-7-43)
 # Support
 [Forum](http://www.kristshell.net/pnp/forum/)
 
