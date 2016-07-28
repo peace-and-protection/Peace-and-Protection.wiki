@@ -14,7 +14,7 @@ You need mIRC to run Peace and Protection. Get it [here](http://www.mirc.com/get
 * Start mIRC;
 * Turn off the script confirmation warning:
 `Tools > Options > Category: Other > Confirm (button) > uncheck 'Confirm when using a command that may run a script'`
-* Type the following in the status window: `/load -rs script\first.mrc`
+* Type the following in the status window: `/load -rs script\first.mrc` and press [Enter]
 * Answer Yes to the _Run initialization commands_ warning;
 * Enjoy and thank pai!
 
