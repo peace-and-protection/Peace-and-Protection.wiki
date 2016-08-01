@@ -751,7 +751,7 @@ MTSVersion 1.1
 Load <pre> Ultra theme loaded.
 Unload <pre> Unloading Ultra theme...
 
-Prefix 2ù12x2ù
+Prefix ∙x∙
 Timestamp OFF
 TimestampFormat [HH:nn]
 ParenText (<c3><text><c1>)
@@ -985,8 +985,6 @@ Some things that have been brought up before and not used are:
 3. Added <timestamp> and %::timestamp. Timestamp format is now on the appropriately named TimestampFormat line, and now Timestamp is simply ON or OFF. 
 4. MTSVersion is now 1.1 due to the <timestamp> addition.
 
-
-
 ### 8-20-2001: Draft 8.1 changes (Variant)
 
 1. Typo <addres>s fixed in ultra.mts example theme
@@ -1015,7 +1013,6 @@ This draft is largely unchanged from draft 7, but it needed a few small tweaks h
 9. Some other minor corrections.
 10. MTSVersion is now 0.97. This draft will probably become the final draft except for grammatical fixes. MTSVersion 1.0 is still pending.
 
-
 ### 8-15-2001: Draft 6 changes (Variant)
 
 Too many changes to mention all.
@@ -1032,7 +1029,7 @@ Too many changes to mention all.
 1. Changed ** to ---- everywhere (its a bit more professional)
 2. In chapter 3, it used to say that supplemental theme files could go in the same directory as the .mts file, which is not a good idea because it could cause clutter. The standard is the same as it was in draft 2 now - supplemental files must be in the theme's subdirectory.
 3. Edited chapter 4 wording, it sounded like the theme's aliases should be specifying %:echo and the other theme vars, which is incorrect.
-4. Removed chapter 10 (example mts script) because it doesn't conform with the standard alias names that were defined in previous drafts. Example MTS engines can be addons, and should not be included in the standard, because we do not suggest how  scripters should/could implement their engines. This is a standard for theme files. Chapter 10 is now suggested alias names.
+4. Removed chapter 10 (example mts script) because it doesn't conform with the standard alias names that were defined in previous drafts. Example MTS engines can be addons, and should not be included in the standard, because we do not suggest how scripters should/could implement their engines. This is a standard for theme files. Chapter 10 is now suggested alias names.
 5. Added $mtsversion required alias that returns the version of MTS a theme engine supports, if the script supports MTS.
 
 ### 8-7-2001: Draft 4.7 changes (pai)
