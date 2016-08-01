@@ -1021,7 +1021,7 @@ Too many changes to mention all.
 3. Scheme support removed - complicated the standard too much.
 4. .mts files can now be loaded from anywhere, but if they have supplemental files, the .mts file must be in the same directory as the supplemental files. It is HIGHLY recommended that supplemental files for one theme not be in the same directory as supplemental files from another theme, due to possible naming conflicts.
 5. Sound support has been added.
-6. MTSVersion is now 0.96 since this draft is the final draft exceptfor grammatical fixes. MTSVersion 1.0 is pending.
+6. MTSVersion is now 0.96 since this draft is the final draft except for grammatical fixes. MTSVersion 1.0 is pending.
 
 
 ### 8-8-2001: Draft 5 changes (Variant)
