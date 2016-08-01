@@ -48,6 +48,8 @@ Cons: You are limited in your flexibility, since there is no actual scripting in
 
 Remember however that MTS is a standard for theme files, not for a theme engine. What this means is that when you see a bug in a theme or engine, it is not a bug in MTS, rather it is a bug in the theme or theme engine.
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 2 - HOW MTS WORKS
 
 A basic run down of what happens during an event that an MTS script wants to format or "theme"-
@@ -65,6 +67,8 @@ A basic run down of what happens during an event that an MTS script wants to for
      * The script calls the theme alias, which formats and displays output
         using these variables.
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 3 - BASIC FORMAT FOR AN MTS THEME FILE
 
 All MTS theme files should have an extension of .MTS. MTS files are simple text files, where each line contains one event, raw, setting, or other piece of theme-related information. 
@@ -78,6 +82,8 @@ Themes may refer to external files such as images or a .MRC file. These files mu
 IT IS HIGHLY RECOMMENDED THAT .MTS FILES BE PUT IN THEIR OWN SUBDIRECTORY SO THAT SUPPLEMENTAL THEME FILES DO NOT CONFLICT WITH OTHER THEMES.
 
 A script may load a theme and process in any way it desires, as long as it achieves the effects detailed in this document. Some behaviors or events may not apply to a given script and can be ignored. A script may also voluntarily ignore certain features, such as images, if desired, but this may diminish the value of some themes.
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CHAPTER 4 - FORMAT OF EVENTS AND RAWS IN MTS THEME FILES
 
@@ -105,6 +111,8 @@ These aliases are stored in a separate .MRC file. (this file is mentioned on the
 Note that `!Script` by itself should not be an error- it should simply "do nothing", essentially preventing any output.
 
 This covers the basics of how a script should handle a theme- Check the line, and either replace <variables> and display it, or set %::variables and call the listed alias. Note that when replacing <variables>, you should also replace <lt> and <gt> with < and > so a theme can use those characters. (see chapter 9 for details.)
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CHAPTER 5 - VARIABLES USED IN EVENTS AND RAWS
 
@@ -264,6 +272,8 @@ List of all variables without duplicates-
 %::ctcp     %::naddress    %::server
 ```                               
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 6 - MTS FILE FORMAT - SETTINGS AND INFORMATION
 
 .MTS files contain more than just events and raws- they contain other lines with information and settings. These settings are covered in this chapter. Remember that all entries in an .MTS file take up one line. Actual events and raws are in the next chapter. Also note that the setting names are not case sensitive.
@@ -410,6 +420,8 @@ Scheme1         These lines contain names of color schemes that the theme
 Scheme2         contains. See chapter 9 for details on this optional feature.
 etc...
 ```
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CHAPTER 7 - MTS FILE FORMAT - EVENTS AND RAWS
 
@@ -658,6 +670,8 @@ RAW.482         Not opped- %::chan.
 RAW.Other       Used for any raw not found in the theme.
 ```
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 8 - MTS FILE FORMAT - SOUNDS (OPTIONAL)
 
 This chapter describes a method of adding sound events to a theme. Support for this in a script is entirely optional. Scripts are encouraged to have their own sound events not listed here. 
@@ -693,6 +707,8 @@ SndPager
 ```
 Ideally, the theme engine should determine the type of file the theme is trying to play (whether mid, mp3, or wav), and
 use the appropriate command. MTS does not standarize on a sound format. The simplest way to implement sounds is to add a line in /theme.text that checks for SndEventName and if it exists, play the sound. This will not catch many of the more common events, however, such as SndOpen or SndConnect. This is up to scripter preference.
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CHAPTER 9 - MTS FILE FORMAT - SCHEMES (OPTIONAL)
 
@@ -736,6 +752,8 @@ Prefix [*]
 When a script (that supported schemes) were to load this theme, it would first load everything in the [mts] section. Then, it would grab all of the scheme names from the SchemeN lines, and prompt the user for the scheme to load. Then, it would load the associated [schemeN] section, overriding anything in the original theme. 
 
 Note how the theme includes a Colors line in the main section. This is so that a script that doesn't support schemes will still load the theme properly.
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CHAPTER 10 - A SAMPLE THEME FILE
 ```
@@ -870,6 +888,8 @@ FontQuery IBMPC,13
 ;------------ultra.mts-------------File end-----
 ```
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 11 - SCRIPTING AND THEMING NOTES
 
 Some important notes that apply to the script processing the theme files-
@@ -944,6 +964,8 @@ Important notes for theme files-
 
 11. An item in a theme file with no value, such as TextChan by itself,should do nothing. This especially applies to schemes - a scheme should have the capability to override (or remove) a setting in the main theme.
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 12 - STANDARD MTS ALIAS NAMES
 
 The following are required aliases for the theme engine. These are standardized so that addons can easily detect and use an MTS-enabled script.
@@ -968,6 +990,8 @@ The following are suggested aliases, that a script will probably want to have.
 `/theme.unload`
   Unloads a theme, returning to default display
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
+
 ## CHAPTER 13 - FUTURE EXPANSION
 
 Currently there are no plans to add anything else major to MTS. 
@@ -975,6 +999,8 @@ Currently there are no plans to add anything else major to MTS.
 Some things that have been brought up before and not used are:
 
 1. Line separator support - still not sure how this could be implemented in a theme engine. Recommend outputting - as the text for an event. Would be much easier if mIRC supported /linesep -f.
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CHANGE LOG
 
@@ -1126,6 +1152,8 @@ directory as supplemental files from another theme, due to possible naming confl
 7. Added CLINE. lines into the default ultra theme. Only multiserver scripts can use the CLINE.*CHAR lines though, since they don't use mIRC's IRC connection and can /aline to their @windows.
 8. Added VERSION and LOAD lines into the MTS standard, to have the theme version, and LOAD to echo something about your theme being loaded, or to use !Script: to process an alias in your theme's .mrc file.
 9. MTSVERSION is now 0.91
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#contents)
 
 ## CREDITS
 
