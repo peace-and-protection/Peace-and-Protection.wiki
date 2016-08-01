@@ -10,7 +10,7 @@ P.S.: You can also double-click in the Status, Query and Channel windows as well
 
 #### Using the command line interface
 
-Every option that you can set through PnP's dialogs, custom windows and menu's you can also set via a command.
+Most -if not all- options that you can set through PnP's dialogs, custom windows and menu's you can also set via a command.
 
 ##### Example 1
 
