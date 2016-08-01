@@ -1,3 +1,5 @@
+[[https://github.com/solbu/Peace-and-Protection/blob/master/script/PAI1.BMP|alt=PAI1]]
+
 Out of all mIRC scripts, Pai's Peace and Protection is undefeated in style and substance. Pai released PnP 4.22 back in February 2002. It's contains some 30.000 lines of code and covers most inbuilt mIRC identifiers and aliases. 
 Whereas other scripts are no longer working (due to relying on dlls that no longer work with newer mIRC versions), PnP continues to shine as it's all pure mSL! 
 
