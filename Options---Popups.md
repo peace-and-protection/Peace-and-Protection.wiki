@@ -8,13 +8,11 @@ Command to access dialog: `/config 18`
 Command to access dialog: `/config 19`
 ![Popups3](http://i.imgur.com/hCueQaC.png)
 
-Command to access dialog: `/config 19`
-[Popups4](http://i.imgur.com/TOtSVvv.png)
-
 Command to access dialog: `/config 20`
-[Popups5](http://i.imgur.com/bWOdbgS.png)
+![Popups4](http://i.imgur.com/TOtSVvv.png)
 
 Command to access dialog: `/config 21`
-[Popups6](http://i.imgur.com/pnt7Olg.png)
+![Popups5](http://i.imgur.com/bWOdbgS.png)
 
 Command to access dialog: `/config 22`
+![Popups6](http://i.imgur.com/pnt7Olg.png)
