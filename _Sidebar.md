@@ -8,4 +8,7 @@
 * [About PnP configuration](About PnP configuration)
 * [Configuration Wizard](Configuration Wizard)
 * [Options](Options)
+  * [Away](Options > Away)
+  * [Display](Options > Display)
+  * [Popups](Options > Popups)
 * [Theme Central](Theme Central)
