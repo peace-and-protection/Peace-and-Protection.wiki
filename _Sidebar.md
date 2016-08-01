@@ -1,4 +1,4 @@
 ## Getting started
 
-* [Why Peace and Protection](Why_PnP)
+* [Why Peace and Protection](Why Peace and Protection)
 * [Installing PnP](Intalling_PnP)
