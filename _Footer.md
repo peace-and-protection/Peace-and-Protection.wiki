@@ -1,1 +1,1 @@
-[[https://github.com/solbu/Peace-and-Protection/blob/master/script/PAI1.BMP|alt=PAI1]] Get involved! Join us on [IRC - EFNET](irc://irc.efnet.org/peace&protection), the [PnP forum](http://www.kristshell.net/pnp/forum), here on GitHub or on [Facebook](http://www.facebook.com/pnp422)!!!
+Get involved! Join us on [IRC - EFNET](irc://irc.efnet.org/peace&protection), the [PnP forum](http://www.kristshell.net/pnp/forum), here on GitHub or on [Facebook](http://www.facebook.com/pnp422)!!!
