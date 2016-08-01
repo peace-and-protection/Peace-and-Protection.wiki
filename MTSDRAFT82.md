@@ -7,20 +7,20 @@ This is a fairly large document and is mostly geared toward scripters that will 
 ## CONTENTS
 
 * [Chapter 1 - The MTS Concept](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-1---the-mts-concept)
-* Chapter 2 - How MTS Works
-* Chapter 3 - Basic Format for an MTS Theme File
-* Chapter 4 - Format of Events and Raws in MTS Theme Files
-* Chapter 5 - Variables Used in Events and Raws
-* Chapter 6 - MTS File Format - Settings and Information
-* Chapter 7 - MTS File Format - Events and Raws
-* Chapter 8 - MTS File Format - Sounds (Optional)
-* Chapter 9 - MTS File Format - Schemes (Optional)
-* Chapter 10 - A Sample Theme File
-* Chapter 11 - Scripting and theming Notes
-* Chapter 12 - Standard MTS alias names
-* Chapter 13 - Future Expansion
-* Change Log
-* Credits
+* [Chapter 2 - How MTS Works](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-2---how-mts-works)
+* [Chapter 3 - Basic Format for an MTS Theme File](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-3---basic-format-for-an-mts-theme-file)
+* [Chapter 4 - Format of Events and Raws in MTS Theme Files](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-4---format-of-events-and-raws-in-mts-theme-files)
+* [Chapter 5 - Variables Used in Events and Raws](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-5---variables-used-in-events-and-raws)
+* [Chapter 6 - MTS File Format - Settings and Information](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-6---mts-file-format---settings-and-information)
+* [Chapter 7 - MTS File Format - Events and Raws](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-7---mts-file-format---events-and-raws)
+* [Chapter 8 - MTS File Format - Sounds (Optional)](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-8---mts-file-format---sounds-optional)
+* [Chapter 9 - MTS File Format - Schemes (Optional)](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-9---mts-file-format---schemes-optional)
+* [Chapter 10 - A Sample Theme File](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-10---a-sample-theme-file)
+* [Chapter 11 - Scripting and theming Notes](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-11---scripting-and-theming-notes)
+* [Chapter 12 - Standard MTS alias names](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-12---standard-mts-alias-names)
+* [Chapter 13 - Future Expansion](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-13---future-expansion)
+* [Change Log](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#change-log)
+* [Credits](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#credits)
 
 ## TERMINOLOGY
 
