@@ -6,7 +6,7 @@ This is a fairly large document and is mostly geared toward scripters that will 
 
 ## CONTENTS
 
-* Chapter 1 - The MTS Concept
+* [Chapter 1 - The MTS Concept](https://github.com/solbu/Peace-and-Protection/wiki/MTSDRAFT82#chapter-1---the-mts-concept)
 * Chapter 2 - How MTS Works
 * Chapter 3 - Basic Format for an MTS Theme File
 * Chapter 4 - Format of Events and Raws in MTS Theme Files
