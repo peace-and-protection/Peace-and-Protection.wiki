@@ -1,0 +1,12 @@
+## First steps
+
+* Obtain a legal copy of mIRC. Get it [here](http://www.mirc.com/get.html).
+* Obtain a copy of Peace and Protection script. Download either [the latest release](https://github.com/solbu/Peace-and-Protection/releases) or [master](https://github.com/solbu/Peace-and-Protection/archive/master.zip)
+
+## Second steps
+
+1. Install mIRC;
+2. Run mIRC (please note that %appdata%\mIRC is created);
+3. Turn off 'Confirm when using a command that may run a script' in mIRC Options. (Alt + O > Category: Other > Confirm... button > bottom check box)
+4. Unzip and place the **addons**, **script** and **themes** directories as well as the files **kicks.txt**, **quits.txt**, **whatsnew.txt**, **pp-faq.txt** and **pp-readme.txt**
+5. In the status window in mIRC, type `/load -rs script\first.mrc` and press [Enter]
