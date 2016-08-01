@@ -53,7 +53,8 @@ Remember however that MTS is a standard for theme files, not for a theme engine.
 A basic run down of what happens during an event that an MTS script wants to format or "theme"-
 
 1. The script catches the event in mIRC, using a script event or raw.
-2. The script checks the theme file to see what the theme wishes to do for this event. If the theme has a simple line of text for this event- 
+2. The script checks the theme file to see what the theme wishes to do for this event. If the theme has a simple line of text for this event-
+ 
   a. The script replaces special codes (variables) in the line of text, such as nickname, channel, colors, etc.
   b. The script then displays the line of text to the screen. If the theme instead refers to an alias name-
      * The script sets a number of mIRC %::variables to values such as
