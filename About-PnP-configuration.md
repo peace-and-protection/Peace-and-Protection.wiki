@@ -41,7 +41,7 @@ Or via a command:
 
 #### Using the filesystem
 
-Caution to be advised! But sometimes this is the quickest and easiest option. For example when re-installing PnP:
+Caution to be advised! But sometimes this is the quickest and easiest option. For example when re-installing your entire configuration/profile:
 
 * Quit mIRC if it's running
 * Rename %appdata%\mIRC to %appdata%\mIRC.old
