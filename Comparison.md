@@ -42,4 +42,4 @@
 | Voting | N | Y | N | Y | N |
 | Winamp integration | N | Y | N | N | Y |
 
-* Pai wrote an email checker addon.
+\* Pai wrote an email checker addon.
