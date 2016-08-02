@@ -1,5 +1,5 @@
 ### How to join us on IRC
-There's a variety of ways in which you can join us on the EFNET network.
+There's a variety of ways how to join the support channel on the EFNET IRC network.
 
 #### Method 1 - Using the command line interface
 Using the following mIRC commands:
