@@ -19,7 +19,7 @@
 | Bouncer integration | N | Y | Y | Y | N |
 | Buddy / Userlist | Y | N | N | Y | Y |
 | Clone scanner | Y | Y | Y | Y | Y |
-| E-Mail Checker | N | N | Y | Y | N |
+| E-Mail Checker | N* | N | Y | Y | N |
 | Fileserv | Y | N | N | Y | Y |
 | IRC Quotes | N | N | N | Y | N |
 | iTunes integration | N | Y | N | N | N |
@@ -41,3 +41,5 @@
 | Themes | Y | Y | Y | Y | Y |
 | Voting | N | Y | N | Y | N |
 | Winamp integration | N | Y | N | N | Y |
+
+* Pai wrote an email checker addon.
