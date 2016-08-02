@@ -1,7 +1,6 @@
 ## First steps
 
-* Obtain a legal copy of mIRC. Get it [here](http://www.mirc.com/get.html). Half-price voucher [here].(http://www.mirc.com/register.php?coupon=MIRC-SWV0-MNKL
-)
+* Obtain a legal copy of mIRC. Get it [here](http://www.mirc.com/get.html). Half-price voucher [here](http://www.mirc.com/register.php?coupon=MIRC-SWV0-MNKL).
 * Obtain a copy of Peace and Protection script. Download either [the latest release](https://github.com/solbu/Peace-and-Protection/releases) or [master](https://github.com/solbu/Peace-and-Protection/archive/master.zip)
 
 ## Second steps
