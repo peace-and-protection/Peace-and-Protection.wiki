@@ -12,7 +12,7 @@ Set your alt nickname (in case nickname is in use):
 
 `/anick mynickname_`
 
-Connect to Efnet and join the channel:
+Connect to EFnet and join the channel:
 
 `/server -m efnet -j #peace&protection`
 
