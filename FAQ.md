@@ -1,6 +1,3 @@
-### What does PnP look like?
-Some screenshots are available [here](http://www.stpircscrim.org/index.php/reviews/3-quick-review-of-peace-and-protection). Alternatively, plenty pictures are to be found here in the wiki.
-
 ### Themes
 
 #### A dark theme such as found in NoNameScript or nbs-irc?   
