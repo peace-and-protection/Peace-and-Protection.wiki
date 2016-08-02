@@ -1,10 +1,7 @@
 ### How to join us on IRC
 
-server: irc.efnet.org
-
-port: 6667
-
-channel: #peace&protection
+server: irc.efnet.org  
+  channel: #peace&protection
 
 There's a variety of ways how to join the support channel on the EFNET IRC network.
 
