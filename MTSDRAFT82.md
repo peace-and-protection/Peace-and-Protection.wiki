@@ -1,6 +1,6 @@
 ## MTS DRAFT 8.2 - VERSION 1.1
 
-This is the MTS 1.1 draft. Very little has changed since 1.0, but make sure to check the changes section of this file so you can update your engines to be compatible with this version. 
+This is the MTS 1.1 draft. Very little has changed since 1.0. 
 
 This is a fairly large document and is mostly geared toward scripters that will be implementing theme engines.
 
