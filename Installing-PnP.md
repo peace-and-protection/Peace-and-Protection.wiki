@@ -8,5 +8,8 @@
 1. Install mIRC;
 2. Run mIRC (please note that %appdata%\mIRC is created);
 3. Turn off 'Confirm when using a command that may run a script' in mIRC Options. (Alt + O > Category: Other > Confirm... button > bottom check box)
+
+  ![ScriptWarning](http://i.imgur.com/rjPtOIV.png)
+
 4. Unzip and place the **addons**, **script** and **themes** directories as well as the files **kicks.txt**, **quits.txt**, **whatsnew.txt**, **pp-faq.txt** and **pp-readme.txt** in %appdata%\mIRC
 5. In the status window in mIRC, type `/load -rs script\first.mrc` and press [Enter]
