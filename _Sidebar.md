@@ -30,4 +30,4 @@
   * [FAQ](https://github.com/solbu/Peace-and-Protection/wiki/FAQ)
   * [Bug Tracker](https://github.com/solbu/Peace-and-Protection/issues)
   * [Forums](http://www.kristshell.net/pnp/forum/)
-  * [IRC](irc://irc.efnet.org/#peace&protection)
+  * [IRC](irc://irc.efnet.org/peace&protection)
