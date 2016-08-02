@@ -1,7 +1,7 @@
 ### How to join us on IRC
 
-server: irc.efnet.org  
-  channel: #peace&protection
+server: _irc.efnet.org_  
+  channel: _#peace&protection_
 
 There's a variety of ways how to join the support channel on the EFNET IRC network.
 
