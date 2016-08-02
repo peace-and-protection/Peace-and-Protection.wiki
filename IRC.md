@@ -6,7 +6,7 @@ Using the following mIRC command:
 
 `/server -m efnet -j #peace&protection`
 
-Using the following PnP command:
+Or you can use the following PnP command instead:
 
 `/fav + EFNet #peace&protection`
  
