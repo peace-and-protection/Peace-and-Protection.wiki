@@ -1,7 +1,7 @@
 ### How to join us on IRC
 There's a variety of ways in which you can join us on the EFNET network.
 
-#### Using the command line interface
+#### Method 1 - Using the command line interface
 Using the following mIRC command:
 
 `/server -m efnet -j #peace&protection`
@@ -12,7 +12,7 @@ Using the following PnP command:
  
 `Press F11`
 
-#### Using the graphical user interface
+#### Method 2 - Using the graphical user interface
 
 1. Go to mIRC Options (Alt + O) or press on the icon as seen below.
 
@@ -34,6 +34,6 @@ Using the following PnP command:
 
   ![Joined_peace&protection](http://i.imgur.com/EmzjAkf.png)
 
-#### Using the built-in protocol handler (clicking on the following link)
+#### Method 3 - Using the built-in protocol handler (clicking on the following link)
 
 [irc://irc.efnet.org/peace&protection](irc://irc.efnet.org/peace&protection)
