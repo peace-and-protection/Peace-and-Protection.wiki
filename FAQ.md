@@ -9,4 +9,4 @@
 Pai wrote one! Download it [here](http://web.archive.org/web/20020203053052/http://www.pairc.com/pnp/addon/dice.zip).
 
 #### A spellcheck addon that will correct commonly misspelled words?  
-Pai wrote one! Download it [here](http://web.archive.org/web/20020203053052/http://www.pairc.com/pnp/addon/spellchk.zip)
+Pai wrote one! Download it [here](http://web.archive.org/web/20020203053052/http://www.pairc.com/pnp/addon/spellchk.zip).
