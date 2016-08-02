@@ -1,4 +1,4 @@
-The configuration wizard(/wizard) runs automatically once after PnP installs. 
+The configuration wizard(/wizard) runs automatically once after PnP installs. It can be run any time thereafter as well.
 
 Tip: Quickly turn off all channel protections via the configuration wizard (/wizard). Uncheck 'Enable default channel protections'. (You may want this if you are connecting via a bouncer and you are op on a channel...)
 
