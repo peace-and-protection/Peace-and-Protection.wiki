@@ -2,11 +2,21 @@
 There's a variety of ways in which you can join us on the EFNET network.
 
 #### Method 1 - Using the command line interface
-Using the following mIRC command:
+Using the following mIRC commands:
+
+Set your nickname:
+
+`/nick mynickname`
+
+Set your alt nickname (in case nickname is in use):
+
+`/anick mynickname_`
+
+Connect to Efnet and join the channel:
 
 `/server -m efnet -j #peace&protection`
 
-Or you can use the following PnP command instead:
+Or -after you have set your nicknames- you can use the following PnP command instead:
 
 `/fav + EFNet #peace&protection`
  
