@@ -34,6 +34,6 @@ Using the following PnP command:
 
   ![Joined_peace&protection](http://i.imgur.com/EmzjAkf.png)
 
-#### Clicking on the following link
+#### Using the built-in protocol handler (clicking on the following link)
 
 [irc://irc.efnet.org/peace&protection](irc://irc.efnet.org/peace&protection)
