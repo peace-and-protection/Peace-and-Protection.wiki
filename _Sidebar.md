@@ -24,7 +24,8 @@
 * [Theme Central](Theme Central)
 
 ## Addons
-* [About Addons](About addons)
+* [About addons](About addons)
+* [New addon template](New addon template)
 
 ## MTS 
   * [MTS DRAFT 8.2 - VERSION 1.1](MTSDRAFT82)
