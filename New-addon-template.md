@@ -89,37 +89,21 @@ As you can see Pai wraps the meta and configuration data pertaining to the file 
 | sockets= | These sockets are closed when the addon is uninstalled. Space delimited.
 | hashcid= | These cid specific hashes are deleted (wildcard ok). Space delimited.
 | hashpnp= | These hash items under hash table **pnp** are deleted (wildcard ok). Space delimited.
-
-| [Files] | Explanation |
-| --- | --- |
+| **[Files]** | **Explanation** |
 | 1=  | Start with 1= and increment as necessary. First item is always the actual .ppa file. When clicking on Delete in the addon dialog, all files under [Files] and [Other] are deleted.
-
-| [Other] | Explanation |
-| --- | --- |
+| **[Other]** | **Explanation** |
 | 1=  | See above.
-
-| [Notes] | Explanation |
-| --- | --- |
+| **[Notes]** | **Explanation** |
 | 1=  | Start with 1= and for every new paragraph increment it. Put your information about the addon here. Gets displayed in the addon dialog.
-
-| [Menu] | Explanation |
-| --- | --- |
+| **[Menu]** | **Explanation** |
 | 1=  | This builds a popup menu under PnP > Addons > **Addon name** 
-
-| [Nicklist] | Explanation |
-| --- | --- |
+| **[Nicklist]** | **Explanation** |
 | 1=  | This builds a popup menu when you right-click a nick.
-
-| [Query] | Explanation |
-| --- | --- |
+| **[Query]** | **Explanation** |
 | 1=  | This builds a popup menu when you right-click in a query.
-
-| [Channel] | Explanation |
-| --- | --- |
-| 1=  | This builds a popup menu wen you right-click in a channel.
-
-| [Interfaces] | Explanation |
-| --- | --- |
+| **[Channel]** | **Explanation** |
+| 1=  | This builds a popup menu when you right-click in a channel.
+| **[Interfaces]** | **Explanation** |
 | bot=  | Bot interface. Gets used in opcmd.mrc.
 
 
