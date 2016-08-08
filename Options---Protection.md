@@ -5,6 +5,6 @@ Command to access dialog: `/config 30`
 ### Notes
 #### Verify channels you are invited to
 When this option is set, PnP checks the modes of the channel you are invited to. (This performs a `.raw mode $chan`). 
-Be advised, on some networks, this results in a RAW.442### :
+Be advised, on some networks, this results in a RAW.442:
 
-[#channelname] You are not on that channel
+[\#channelname] You are not on that channel
