@@ -22,3 +22,7 @@
 | SPAM BLOCKER | SPAMBLCK.PPA | PPSPAMBL | This addon is used to block unwanted spam and other unwanted queries, messages, and file sends. It can block based when you or a user joins or parts, block any users that you don't recognize, block based on op status, or even block based on specific words and phrases you define.
 | XDCC | XDCC.PPA | PPXDCC | This addon adds full XDCC features to PnP. XDCC allows you to offer specific files for people to request from you using XDCC CTCPs. XDCC is designed for sharing a small number of files and is not suited for full-fledged file serving or sharing. See 'XDCC' under the PnP menu for options.
 | X Z P BOTS | XW.PPA | PPXWZBOT | This addon adds X support to PnP on Undernet. It also adds Z support on OzOrg and P support on Planetarion, which use similar commands. It includes popups to access almost all X/Z/P commands, as well as auto-login features. Commands can be accessed through popups (channel, nicklist, and status) as well as via '/x command' or by doing normal op commands when not opped. (for example, /opme or /kick when you aren't opped will use X automatically, IF you've tried to log in.)
+
+### Older addons
+
+Pai wrote a couple of addons for older versions of PnP, such as an email checker, spell checker etc. These are supported in PnP 4.22 through the use of addon320.mrc. They are available here: [https://github.com/acvxqs/PnPAddons320](https://github.com/acvxqs/PnPAddons320)
