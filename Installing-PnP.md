@@ -15,4 +15,4 @@
 5. In the status window in mIRC, type `/load -rs script\first.mrc` and press [Enter]
 6. Enjoy!
 
-![PnPStartup](http://i.imgur.com/nS66Sln.gif)
+  ![PnPStartup](http://i.imgur.com/nS66Sln.gif)
