@@ -13,3 +13,6 @@
 
 4. Unzip and place the **addons**, **script** and **themes** directories as well as the files **kicks.txt**, **quits.txt**, **whatsnew.txt**, **pp-faq.txt** and **pp-readme.txt** in %appdata%\mIRC
 5. In the status window in mIRC, type `/load -rs script\first.mrc` and press [Enter]
+6. Enjoy!
+
+![PnPStartup](http://i.imgur.com/nS66Sln.gifv)
