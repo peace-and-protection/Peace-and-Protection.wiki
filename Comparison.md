@@ -34,7 +34,7 @@
 | Sound support | Y | Y | Y | Y | Y |
 | Support for ChanServ | Y | N | Y | N | N |
 | Support for NickServ | Y | Y | Y | Y | N |
-| Support for P bot (Planetarion) | Y | N | N | N | N |
+| Support for P bot (Netgamers) | Y | N | N | N | N |
 | Support for Q bot (Quakenet) | N | Y | Y | Y | N |
 | Support for X bot (UnderNet) | Y | Y | Y | Y | N |
 | System Information | N | Y | Y | Y | Y |
