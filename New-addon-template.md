@@ -104,7 +104,7 @@ As you can see Pai wraps the meta and configuration data pertaining to the file 
 | **[Channel]** | **Explanation** |
 | 1=  | This builds a popup menu when you right-click in a channel.
 | **[Interfaces]** | **Explanation** |
-| bot=  | Bot interface. Gets used in opcmd.mrc.
+| bot=  | Bot interface. Used in opcmd.mrc.
 
 
 
