@@ -1,1 +1,1 @@
-Get involved! Join us on [IRC - EFNET - #peace&protection](irc://irc.efnet.org/peace&protection), the [PnP forum](http://www.kristshell.net/pnp/forum), here on GitHub or on [Facebook](http://www.facebook.com/pnp422)!!!
+Get involved! Join us on [![IRC](https://img.shields.io/badge/IRC-EFNet-red.svg)](irc://irc.efnet.org/peace&protection), the [![Forum](https://img.shields.io/badge/Link-Forum-yellow.svg)](http://www.kristshell.net/pnp/forum), here on GitHub or on [![Facebook](https://img.shields.io/badge/Link-Facebook-blue.svg)](http://www.facebook.com/pnp422)
