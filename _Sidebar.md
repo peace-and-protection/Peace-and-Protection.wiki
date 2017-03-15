@@ -4,10 +4,10 @@
 * [Installing PnP](Installing_PnP)
 
 ## Configuring PnP
-* [About PnP configuration](About PnP configuration)
-* [Configuration Wizard](Configuration Wizard)
+* [About PnP configuration](About_PnP_configuration)
+* [Configuration Wizard](Configuration_Wizard)
 * [Options](Options)
-  * [Away](Options > Away)
+  * [Away](Options_>_Away)
   * [Display](Options > Display)
   * [Popups](Options > Popups)
   * [Channel options](Options > Channel options)
