@@ -10,7 +10,7 @@
   * [Away](Opt_Away)
   * [Display](Opt_Display)
   * [Popups](Opt_Popups)
-  * [Channel options](Opt_Channel options)
+  * [Channel options](Opt_Channel_options)
   * [DCC accept](Opt_DCC accept)
   * [Favorites](Opt_Favorites)
   * [Flashing](Opt_Flashing)
