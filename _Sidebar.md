@@ -7,7 +7,7 @@
 * [About PnP configuration](About PnP configuration)
 * [Configuration Wizard](Configuration Wizard)
 * [Options](Options)
-  * [Away](Options > Away)
+  * [Away](Options \> Away)
   * [Display](Options > Display)
   * [Popups](Options > Popups)
   * [Channel options](Options > Channel options)
