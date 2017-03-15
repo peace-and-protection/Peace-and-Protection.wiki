@@ -11,7 +11,7 @@
   * [Display](Opt_Display)
   * [Popups](Opt_Popups)
   * [Channel options](Opt_Channel_options)
-  * [DCC accept](Opt_DCC accept)
+  * [DCC accept](Opt_DCC_accept)
   * [Favorites](Opt_Favorites)
   * [Flashing](Opt_Flashing)
   * [Language](Opt_Language)
