@@ -1,7 +1,7 @@
 ## Getting started
 
 * [Comparison to other mIRC scripts](Comparison)
-* [Installing PnP](Installing PnP)
+* [Installing PnP](Installing_PnP)
 
 ## Configuring PnP
 * [About PnP configuration](About PnP configuration)
