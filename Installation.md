@@ -16,3 +16,7 @@
 6. Enjoy!
 
   ![PnPStartup](http://i.imgur.com/nS66Sln.gif)
+
+## Error messages?
+
+Just delete everything in the %appdata%\mirc folder and try again!
