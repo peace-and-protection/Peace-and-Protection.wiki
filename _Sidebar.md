@@ -32,6 +32,6 @@
 ## Support
   * [FAQ](https://github.com/solbu/Peace-and-Protection/wiki/FAQ)
   * [Bug Tracker](https://github.com/solbu/Peace-and-Protection/issues)
-  * [Forum](http://www.kristshell.net/pnp/forum/)
+  * [Forum](https://www.kristshell.net/pnp/forum/)
   * [IRC - EFNET](IRC)
   * [Email](mailto:pnp@login.kristshell.net)
