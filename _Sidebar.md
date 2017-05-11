@@ -22,6 +22,21 @@
   * [Other](Opt_Other)
 * [Theme Central](Theme_Central)
 
+## Additional Files
+* [DLGTEXT.DAT](DLGTEXT)
+* [MISCMENU.DAT](MISCMENU)
+* [MSGDEFS.DAT](MSGDEFS)
+* [NETWFEAT.DAT](NETWFEAT)
+* [PUNISH.DAT](PUNISH)
+* [PUNISH2.DAT](PUNISH2)
+* [QUICKHELP.DAT](QUICKHELP)
+* [SERVFEAT.DAT](SERVFEAT)
+* [SNOTICE.DAT](SNOTICE)
+* [WALLOP.DAT](WALLOP)
+* [DOFIRST.INI](DOFIRST)
+* [TRANSUP.INI](TRANSUP)
+* [EVENTS.MTP](EVENTS)
+
 ## Addons
 * [About addons](Addons_About)
 * [New addon template](Addons_New_Template)
