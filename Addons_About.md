@@ -26,3 +26,7 @@
 ### Older addons
 
 Pai wrote a couple of addons for older versions of PnP, such as an email checker, spell checker etc. These are supported in PnP 4.22 through the use of addon320.mrc. They are available here: [https://github.com/acvxqs/PnPAddons320](https://github.com/acvxqs/PnPAddons320)
+
+### Third party addons
+
+A repo for PnP 4.22 addons is kept here: [https://github.com/acvxqs/PnPAddons422](https://github.com/acvxqs/PnPAddons422)
