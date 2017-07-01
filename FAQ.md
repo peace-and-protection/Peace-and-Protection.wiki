@@ -5,7 +5,9 @@
 ### (ZNC) Bouncer
 
 #### Support for znc.in/server-time[-iso]? I.e.: When I connect to my (znc) bouncer the timestamps from the BNC server are overwritten by PnP in mIRC with the current time.
+
 See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894](http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894)
+
 Don't know if we will ever push these changes to the PnP repository, but you can go through `last.mrc` and make the following changes:
 
 Everywhere there is an echo command, delete the `-t` switch and add `$asctime($iif($msgstamp,$msgstamp,$ctime),$timestampfmt) `
