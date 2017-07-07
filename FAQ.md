@@ -8,7 +8,7 @@
 
 See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894](http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894)
 
-Also see: [https://www.github.com/acvxqs/PnPAddons422](https://www.github.com/acvxqs/PnPAddons422) - BNC.PPA (An experimental addon that appends the server-time timestamp to the end of text.
+Also see: [https://www.github.com/acvxqs/PnPAddons422](https://www.github.com/acvxqs/PnPAddons422) - BNC.PPA (An experimental addon that appends the server-time timestamp to the end of text.)
 
 Don't know if we will ever push these changes to the PnP repository, but you can go through `last.mrc` and make the following changes:
 
