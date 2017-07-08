@@ -1,11 +1,12 @@
 | Action | Command syntax |
 | --- | --- |
-| Install EXTRAS.PPA | `/addon i addons\extras.ppa`
-| Uninstall EXTRAS.PPA | `/addon u addons\extras.ppa`
-| Delete EXTRAS.PPA | `/addon d addons\extras.ppa`
-| Show information about EXTRAS.PPA | `/addon n addons\extras.ppa`
-| Run config command EXTRAS.PPA | `/addon c addons\extras.ppa`
-| Run help command EXTRAS.PPA\* | `/addon h addons\extras.ppa`
+| Install LASTSEEN.PPA | `/addon i addons\lastseen.ppa`
+| Install but doesn't run config= command | `/addon ik addons\lastseen.ppa`
+| Uninstall LASTSEEN.PPA | `/addon u addons\lastseen.ppa`
+| Delete LASTSEEN.PPA | `/addon d addons\lastseen.ppa`
+| Show information about LASTSEEN.PPA | `/addon n addons\lastseen.ppa`
+| Run config command LASTSEEN.PPA | `/addon c addons\lastseen.ppa`
+| Run help command LASTSEEN.PPA\* | `/addon h addons\lastseen.ppa`
 
 \* Help is not included in PnP 4.22!
 
