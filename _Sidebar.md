@@ -43,6 +43,7 @@
 
 ## MTS 
   * [MTS DRAFT 8.2 - VERSION 1.1](MTSDRAFT82)
+  * [Themes for PnP](https://github.com/solbu/Peace-and-Protection/tree/themes)
 
 ## Support
   * [FAQ](https://github.com/solbu/Peace-and-Protection/wiki/FAQ)
