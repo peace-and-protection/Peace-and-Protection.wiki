@@ -39,11 +39,11 @@ You can also find a public all purpose theme engine in order to test your themes
 
 ## CHAPTER 2 - FORMAT OF EVENTS AND RAWS IN MTS THEME FILES
 
-Each event or raw has one line in an .MTS file. The line starts with a code that signifies the event or raw. The remainder of the line is the text displayed for that event, but will contain special variable <codes> that will get replaced when the actual event occurs. For example-
+Each event or raw has one line in an .MTS file. The line starts with a code that signifies the event or raw. The remainder of the line is the text displayed for that event, but will contain special variable `<codes>` that will get replaced when the actual event occurs. For example-
 
 `TextChan [<nick>] <text>`
 
-This is a basic theme line for text in a channel window. When it is displayed, the script will replace <nick> with the nickname of the user, and <text> with what they said.
+This is a basic theme line for text in a channel window. When it is displayed, the script will replace `<nick>` with the nickname of the user, and `<text>` with what they said.
 
 Some (or all) events may instead refer to aliases or lines of code. For example-
 
