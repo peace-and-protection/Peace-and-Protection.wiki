@@ -1,10 +1,10 @@
----- MTS DRAFT 8.2 - VERSION 1.1 Themer reference ----
+## MTS DRAFT 8.2 - VERSION 1.1 Themer reference
 
 *** This is for the MTS 1.1 draft. Few things have changed in this draft from the 1.0 version, so themes you make with this reference will most likely be compatible with engines that support the 1.0 draft. This smaller document is geared toward themers and is a scaled down and slightly edited version of the full MTS draft. To view the full MTS draft, please visit http://www.mircscripts.org/mts.php. Feedback and ideas can also be left there.
 
 Also, sample theme files can be found at: [https://github.com/acvxqs/MTS-Themes](https://github.com/acvxqs/MTS-Themes)
 
----- CONTENTS ----
+## CONTENTS
 
 Chapter 1 - Basic Format for an MTS Theme File
 Chapter 2 - Format of Events and Raws in MTS Theme Files
