@@ -376,7 +376,7 @@ etc...
 
 All possible theme events, and all common raws, are listed below. A script is not required to use all events, but most should be used for full effect. Note that if an event or raw is missing, a script should use some sort of default display. A missing event or raw does NOT mean to hide that event or raw.
 
-Whenever an event or raw refers to a variable in %::var format, remember that the same value will be in <var> format when processing normal theme lines. Note that only some %::vars are mentioned- others like %::nick are assumed.
+Whenever an event or raw refers to a variable in %::var format, remember that the same value will be in `<var>` format when processing normal theme lines. Note that only some %::vars are mentioned- others like %::nick are assumed.
 
 Text IRC events:
 ```
