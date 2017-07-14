@@ -738,7 +738,7 @@ Important notes for theme files-
 
 9) Themes should NOT USE /echo. They should only use %:echo.
 
-10) <variables> are not to be used on !Script lines - use the correct %::variable instead.
+10) `<variables>` are not to be used on !Script lines - use the correct %::variable instead.
 
 11) An item in a theme file with no value, such as TextChan by itself, should do nothing. This especially applies to schemes - a scheme should have the capability to override (or remove) a setting in the main theme.
 
