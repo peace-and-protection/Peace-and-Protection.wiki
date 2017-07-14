@@ -34,6 +34,9 @@ IT IS HIGHLY RECOMMENDED THAT .MTS FILES BE PUT IN THEIR OWN SUBDIRECTORY SO THA
 
 You can also find a public all purpose theme engine in order to test your themes out at www.mircscripts.org, made by Eric^^. Keep in mind that his engine is the most popular right now, but if you find problems in it, remember that they are problems with his engine, not with the MTS standard. Make sure you report any problems you find to him.
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
+
 ## CHAPTER 2 - FORMAT OF EVENTS AND RAWS IN MTS THEME FILES
 
 Each event or raw has one line in an .MTS file. The line starts with a code that signifies the event or raw. The remainder of the line is the text displayed for that event, but will contain special variable <codes> that will get replaced when the actual event occurs. For example-
@@ -61,6 +64,9 @@ not having anything after the first word on the line, such as
 `TextChan`
 
 by itself.
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
 
 ## CHAPTER 3 - VARIABLES USED IN EVENTS AND RAWS
 
@@ -212,6 +218,9 @@ List of all variables without duplicates-
 %::ctcp     %::naddress    %::server
 ```                               
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
+
 ## CHAPTER 4 - MTS FILE FORMAT - SETTINGS AND INFORMATION
 
 .MTS files contain more than just events and raws- they contain other lines with information and settings. These settings are covered in this chapter. Remember that all entries in an .MTS file take up one line. Actual events and raws are in the next chapter. Also note that the setting names are not case sensitive.
@@ -268,7 +277,6 @@ Scripts may also choose to use the colors in BaseColors for their own specialize
 `Text color, Nickname color, Text highlight color, Bracket color`
 
 These are merely recommendations- a theme can use these for anything it wishes. The reason for the recommendation is so a theme contains reasonable colors that a script can use for it's own purposes as well. All four colors should ideally produce readable text on the selected background color.
-
 
 Nicklist options in an MTS file:
 
@@ -360,6 +368,9 @@ Scheme1         These lines contain names of color schemes that the theme
 Scheme2         contains. See chapter 9 for details on this optional feature.
 etc...
 ```
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
 
 ## CHAPTER 5 - MTS FILE FORMAT - EVENTS AND RAWS
 
@@ -608,6 +619,9 @@ RAW.482         Not opped- %::chan.
 RAW.Other       Used for any raw not found in the theme.
 ```
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
+
 ## CHAPTER 6 - MTS FILE FORMAT - SOUNDS (OPTIONAL)
 
 This chapter describes a method of adding sound events to a theme. Sounds can be defined for events by simply making another line in the theme in the form of:
@@ -639,6 +653,9 @@ SndAway
 SndBack
 SndPager
 ```
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
 
 ## CHAPTER 7 - MTS FILE FORMAT - SCHEMES (OPTIONAL)
 
@@ -683,6 +700,8 @@ When a script (that supported schemes) were to load this theme, it would first l
 
 Note how the theme includes a Colors line in the main section. This is so that a script that doesn't support schemes will still load the theme properly.
 
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
+
 
 ## CHAPTER 8 - THEMING NOTES
 
@@ -722,3 +741,5 @@ Important notes for theme files-
 10) <variables> are not to be used on !Script lines - use the correct %::variable instead.
 
 11) An item in a theme file with no value, such as TextChan by itself, should do nothing. This especially applies to schemes - a scheme should have the capability to override (or remove) a setting in the main theme.
+
+[contents](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#contents)
