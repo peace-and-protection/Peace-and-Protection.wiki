@@ -6,21 +6,14 @@ Also, sample theme files can be found at: [https://github.com/acvxqs/MTS-Themes]
 
 ## CONTENTS
 
-Chapter 1 - Basic Format for an MTS Theme File
-
-Chapter 2 - Format of Events and Raws in MTS Theme Files
-
-Chapter 3 - Variables Used in Events and Raws
-
-Chapter 4 - MTS File Format - Settings and Information
-
-Chapter 5 - MTS File Format - Events and Raws
-
-Chapter 6 - MTS File Format - Sounds (Optional)
-
-Chapter 7 - MTS File Format - Schemes (Optional)
-
-Chapter 8 - Scripting and theming Notes
+  * [Chapter 1 - Basic Format for an MTS Theme File]()
+  * [Chapter 2 - Format of Events and Raws in MTS Theme Files]()
+  * [Chapter 3 - Variables Used in Events and Raws]()
+  * [Chapter 4 - MTS File Format - Settings and Information]()
+  * [Chapter 5 - MTS File Format - Events and Raws]()
+  * [Chapter 6 - MTS File Format - Sounds (Optional)]()
+  * [Chapter 7 - MTS File Format - Schemes (Optional)]()
+  * [Chapter 8 - Scripting and theming Notes]()
 
 
 ## TERMINOLOGY
