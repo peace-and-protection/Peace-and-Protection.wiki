@@ -6,7 +6,7 @@ Also, sample theme files can be found at: [https://github.com/acvxqs/MTS-Themes]
 
 ## CONTENTS
 
-  * [Chapter 1 - Basic Format for an MTS Theme File]()
+  * [Chapter 1 - Basic Format for an MTS Theme File](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#chapter-1---basic-format-for-an-mts-theme-file)
   * [Chapter 2 - Format of Events and Raws in MTS Theme Files]()
   * [Chapter 3 - Variables Used in Events and Raws]()
   * [Chapter 4 - MTS File Format - Settings and Information]()
