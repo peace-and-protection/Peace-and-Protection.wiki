@@ -12,7 +12,7 @@ Also, sample theme files can be found at: [https://github.com/acvxqs/MTS-Themes]
   * [Chapter 4 - MTS File Format - Settings and Information](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#chapter-4---mts-file-format---settings-and-information)
   * [Chapter 5 - MTS File Format - Events and Raws](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#chapter-5---mts-file-format---events-and-raws)
   * [Chapter 6 - MTS File Format - Sounds (Optional)](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#chapter-6---mts-file-format---sounds-optional)
-  * [Chapter 7 - MTS File Format - Schemes (Optional)]()
+  * [Chapter 7 - MTS File Format - Schemes (Optional)](https://github.com/solbu/Peace-and-Protection/wiki/MTSREF#chapter-7---mts-file-format---schemes-optional)
   * [Chapter 8 - Scripting and theming Notes]()
 
 
