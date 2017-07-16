@@ -46,6 +46,9 @@
   * [MTS Themer reference](MTSREF)
   * [Themes for PnP](https://github.com/solbu/Peace-and-Protection/tree/themes)
 
+## Tips&tricks
+  * [Tips & tricks](TIPS_TRICKS)
+
 ## Support
   * [FAQ](https://github.com/solbu/Peace-and-Protection/wiki/FAQ)
   * [Bug Tracker](https://github.com/solbu/Peace-and-Protection/issues)
