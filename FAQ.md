@@ -14,3 +14,8 @@ See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_wit
 * Connect to your bouncer (ZNC) and playback;
 * Wait until it finishes and turn text theming on (/text on).
 
+### Display
+
+#### Notices
+
+How do I show notices to active instead of all channels? `Tools > Options > IRC > Show in active: Notices`
