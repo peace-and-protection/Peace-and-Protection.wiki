@@ -9,8 +9,8 @@
 
 See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894](http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894)
 
-1] Start mIRC and PNP;
-2] Turn text theming off (/text off)
-3] Connect to your bouncer (ZNC) and playback
-4] wait until it finishes and turn text theming on (/text on)
+* Start mIRC and PNP;
+* Turn text theming off (/text off);
+* Connect to your bouncer (ZNC) and playback;
+* Wait until it finishes and turn text theming on (/text on).
 
