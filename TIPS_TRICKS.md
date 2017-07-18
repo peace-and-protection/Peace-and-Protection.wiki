@@ -20,3 +20,11 @@ PNP allows you to use /+o, /-o, /+h, /-h, /+v, /-v etc shortcuts on the command 
 `/+l 17`
 
 sets channel mode to +l 17.
+
+## #5
+Display timestamps in P&P from bouncer when connecting to for example ZNC? (If option is set in ZNC to timestamp messages)
+
+* Start mIRC and PNP;
+* Turn text theming off (/text off);
+* Connect to your bouncer (ZNC) and playback;
+* Wait until it finishes and turn text theming on (/text on).
