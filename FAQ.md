@@ -6,7 +6,6 @@
 ### (ZNC) Bouncer
 
 #### Support for znc.in/server-time[-iso]? I.e.: When I connect to my (znc) bouncer the timestamps from the BNC server are overwritten by PnP in mIRC with the current time.
-
 See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894](http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894)
 
 * Start mIRC and PNP;
@@ -17,5 +16,12 @@ See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_wit
 ### Display
 
 #### Notices
-
 How do I show notices to active instead of all channels? `Tools > Options > IRC > Show in active: Notices`
+
+### mIRC Commands not working
+
+#### /ban
+The `/ban` command is intercepted by PnP. Newer mIRC switches are not supported by PnP's /ban command. For example kickbanning someone: `//ban -k $me` does not work! Bypass PnP's ban command by prefixing the command with an exclamation mark: `//!ban -k $me`. (See: PnP's `/kb` for kickbanning someone)
+
+#### /server
+The `/server` command is intercepted by PnP.
