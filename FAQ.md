@@ -1,7 +1,8 @@
 ### Themes
 
 #### A dark theme such as found in NoNameScript or nbs-irc?   
-[Check the themes repository](https://github.com/solbu/Peace-and-Protection/tree/themes) and download all or one. Alternatively, check the MTS repository at [MTS Themes](https://github.com/acvxqs/MTS-Themes).
+[Check the themes repository](https://github.com/solbu/Peace-and-Protection/tree/themes) and download all or one. Alternatively, check the MTS repository at [MTS Themes](https://github.com/acvxqs/MTS-Themes). 
+Please note nbs-irc's cold theme (standard theme) has been ported to PnP.
 
 ### (ZNC) Bouncer
 
