@@ -1,6 +1,8 @@
 ## #1
 Quickly turn off all channel protections via the configuration wizard (/wizard). Uncheck 'Enable default channel protections'
 
+P.S.: This is especially handy when you are channel operator behind a bouncer and upon connecting, start kicking users due to text scroll, etc.
+
 ## #2
 Connect to the support channel automatically by setting it up in Favorites:
 ```
