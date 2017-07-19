@@ -23,5 +23,11 @@ How do I show notices to active instead of all channels? `Tools > Options > IRC 
 #### /ban
 The `/ban` command is intercepted by PnP. Newer mIRC switches are not supported by PnP's /ban command. For example kickbanning someone: `//ban -k $me` does not work! Bypass PnP's ban command by prefixing the command with an exclamation mark: `//!ban -k $me`. (See: PnP's `/kb` for kickbanning someone)
 
-#### /server
-The `/server` command is intercepted by PnP.
+### Sound
+
+#### Sounds get disabled after about 30 minutes?
+By default sounds and event beeps are disabled when you are set away. See PnP Options>Away>Other. Just set back with `F12` or uncheck these check boxes!
+
+#### How do I permanently disable sounds? 
+See above. Uncheck both `Disable sounds when away` and `Disable event beeps when away` in PnP Options>Away>Other. Also uncheck `Enable sounds` in mIRC Options>Sound
+
