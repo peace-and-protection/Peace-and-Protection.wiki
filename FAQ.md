@@ -19,6 +19,10 @@ See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_wit
 #### Notices
 How do I show notices to active instead of all channels? `Tools > Options > IRC > Show in active: Notices`
 
+#### Popups
+How can I whois someone in a query and show idle time?
+You may need to Ctrl+ right-click in a Query for the User info>Extended whois option to be visible. Otherwise, you may check the User info option in PnP Options>Popups>Query
+
 ### mIRC Commands not working
 
 #### /ban
