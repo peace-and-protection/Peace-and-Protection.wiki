@@ -21,7 +21,7 @@ How do I show notices to active instead of all channels? `Tools > Options > IRC 
 
 #### Popups
 How can I whois someone in a query and show idle time?
-You may need to Ctrl+ right-click in a Query for the User info>Extended whois option to be visible. Otherwise, you may check the User info option in PnP Options>Popups>Query
+You may need to Ctrl+ right-click in a query for the User info>Extended whois option to be visible. Otherwise, you may check the User info option in PnP Options>Popups>Query. Also, please be advised you can just type `/ew` and hit Enter in a query...
 
 ### mIRC Commands not working
 
