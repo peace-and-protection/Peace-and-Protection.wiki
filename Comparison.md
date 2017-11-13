@@ -37,9 +37,10 @@
 | Support for P bot (Netgamers) | Y | N | N | N | N |
 | Support for Q bot (Quakenet) | N | Y | Y | Y | N |
 | Support for X bot (UnderNet) | Y | Y | Y | Y | N |
-| System Information | N | Y | Y | Y | Y |
+| System Information | N** | Y | Y | Y | Y |
 | Themes | Y | Y | Y | Y | Y |
 | Voting | N | Y | N | Y | N |
 | Winamp integration | N | Y | N | N | Y |
 
 \* Pai wrote an [email checker addon](https://github.com/acvxqs/PnPAddons320).
+\** Rudimentary sys info addon available [here](https://github.com/acvxqs/PnPAddons422).
