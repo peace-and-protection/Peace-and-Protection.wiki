@@ -42,4 +42,4 @@
 | Voting | N | Y | N | Y | N |
 | Winamp integration | N | Y | N | N | Y |
 
-\* Pai wrote an [email checker addon](http://web.archive.org/web/20020203053052/http://www.pairc.com/pnp/addon/ultemail.zip).
+\* Pai wrote an [email checker addon](https://github.com/acvxqs/PnPAddons320).
