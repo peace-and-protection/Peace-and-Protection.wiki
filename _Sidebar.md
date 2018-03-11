@@ -40,8 +40,8 @@
 ## Addons
 * [About addons](Addons_About)
 * [New addon template](Addons_New_Template)
-* [Example 1](Simple Hash Viewer)
-* [Example 2](StatBrag by Polexxia)
+* [Example 1](Addons_Simple_Hash_Viewer)
+* [Example 2](Addons_StatBrag)
 
 ## MTS 
   * [MTS DRAFT 8.2 - VERSION 1.1](MTSDRAFT82)
