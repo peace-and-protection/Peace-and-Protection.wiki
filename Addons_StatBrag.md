@@ -1,3 +1,5 @@
+# Example - StatBrag by Polexxia
+## Moo.dll crashes mirc 7.xx when used!
 ```
 ; #= ppextra -rs
 ; ########################################
