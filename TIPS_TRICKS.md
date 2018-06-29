@@ -33,3 +33,10 @@ Display timestamps in PNP from bouncer when connecting to for example ZNC? (If o
 
 ## #6
 Did you select View > Full Screen from the mIRC menu? Did you press F11 to go back? You can't as the F11 key is intercepted by PNP. Type either `/showmirc -r` or `/showmirc -x` to get back to Normal View.
+
+## #7
+Tip #7: Evan Greene created a mIRC/msl syntax highlighter and autocomplete for Sublime Text 3. Can be found here: https://packagecontrol.io/packages/mIRC%20Scripting%20Language%20(Highlighting%20and%20Autocomplete)
+
+(He includes a special thanks to pai's PnP)
+
+Our gratitude goes out to Evan for his work!
