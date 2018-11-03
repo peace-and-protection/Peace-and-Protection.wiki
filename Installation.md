@@ -19,4 +19,6 @@
 
 ## Error messages?
 
-Just delete everything in the %appdata%\mirc folder and try again!
+`* No such identifier: $_cfgi (line 825, first.mrc`
+
+You probably have `Identifier Warning` enabled under mIRC's script editor > menubar > Options. Make sure this is disabled.
