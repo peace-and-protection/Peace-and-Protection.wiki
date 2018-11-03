@@ -6,15 +6,15 @@
 *** [#underworld] users- 39 op(s) 105.41% - 35 other(s) 94.59%
 ```
 
-## SYMPTOMS
+## Symptoms
 - Everyone is counted as an op one more time than supposed to. Ops are counted twice, while everyone else is counted as ops once (too).
 - Anyone with more than one mode (op/halfop/voice) is counted equally many times. (For example both as op and voice)
 - Being alone with +ohv in a channel will return 1 total user(s), 2 ops, 1 halfop, 1 voice to a /names request.
 
-## SHORT ANSWER
+## Short answer
 Scratching the surface of this, it appears that PnP can't handle UHNAMES messages from server properly.
 
-## LONG ANSWER
+## Long answer
 UHNAMES is different as the whole nick!user@host is returned in addition to every mode (@%+) the user has on channel instead of just a nickname with the first matching prefix.
 
 PnP seem to count every occurrence of defined prefixes when it receives a NAMES reply from server. This includes every usermodes set, plus the @ between ident and ip/host will increase the op count as well. With traditional NAMES responses, this hasn't been an issue.
