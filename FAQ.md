@@ -7,12 +7,9 @@ Please note nbs-irc's cold theme (standard theme) has been ported to PnP.
 ### (ZNC) Bouncer
 
 #### Support for znc.in/server-time[-iso]? I.e.: When I connect to my (znc) bouncer the timestamps from the BNC server are overwritten by PnP in mIRC with the current time.
-See: [http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894](http://forums.mirc.com/ubbthreads.php/topics/260894/Override_timestamp_with_/echo_#Post260894)
 
-* Start mIRC and PNP;
-* Turn text theming off (/text off);
-* Connect to your bouncer (ZNC) and playback;
-* Wait until it finishes and turn text theming on (/text on).
+Note: [https://forums.mirc.com/ubbthreads.php/topics/264718/Re:_Server-time_does_not_appea#Post264718](https://forums.mirc.com/ubbthreads.php/topics/264718/Re:_Server-time_does_not_appea#Post264718)
+
 
 ### Display
 
@@ -35,4 +32,3 @@ By default sounds and event beeps are disabled when you are set away. See PnP Op
 
 #### How do I permanently disable sounds? 
 See above. Uncheck both `Disable sounds when away` and `Disable event beeps when away` in PnP Options>Away>Other. Also uncheck `Enable sounds` in mIRC Options>Sound
-
