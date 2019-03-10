@@ -8,7 +8,11 @@ Please note nbs-irc's cold theme (standard theme) has been ported to PnP.
 
 #### Support for znc.in/server-time[-iso]? I.e.: When I connect to my (znc) bouncer the timestamps from the BNC server are overwritten by PnP in mIRC with the current time.
 
-Note: [https://forums.mirc.com/ubbthreads.php/topics/264718/Re:_Server-time_does_not_appea#Post264718](https://forums.mirc.com/ubbthreads.php/topics/264718/Re:_Server-time_does_not_appea#Post264718)
+Note:
+This only happens when text-theming is turned on. `#pp-texts on` begins on line 124 in last.mrc. Might have to amend the echo command from `set -u %:echo echo -lmbfti2 $chan` to `set -u %:echo echo -lmbfi2t $+ $msgstamp $chan ` under the various events. (text|action|notice|etc)
+
+See:
+[https://forums.mirc.com/ubbthreads.php/topics/264718/Re:_Server-time_does_not_appea#Post264718](https://forums.mirc.com/ubbthreads.php/topics/264718/Re:_Server-time_does_not_appea#Post264718)
 
 
 ### Display
