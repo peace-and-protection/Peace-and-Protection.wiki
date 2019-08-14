@@ -43,6 +43,7 @@
 * [Example 1 - Hash Viewer](Addons_Simple_Hash_Viewer)
 * [Example 2 - StatBrag](Addons_StatBrag)
 * [Tutorial - Weather add-on Part 1](Tut_weather_part_1)
+* [Tutorial - Weather add-on Part 2](Tut_weather_part_2)
 
 ## MTS 
   * [MTS DRAFT 8.2 - VERSION 1.1](MTSDRAFT82)
