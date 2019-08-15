@@ -72,8 +72,8 @@ dialog weather {
   combo 2, 10 15 50 50, size
   button "Add", 3, 65 15 27 11, disable
   button "Remove", 4, 65 30 27 11, disable
-  radio "Whitelist channels", 5, 10 70 60 10, group
-  radio "Blacklist channels", 6, 10 80 60 10
+  radio "Whitelist channels", 5, 10 70 60 10, group disable
+  radio "Blacklist channels", 6, 10 80 60 10, disable
 
   box "Specify channels:", 7, 103 5 95 90
   combo 8, 108 15 50 50, size disable
@@ -81,27 +81,27 @@ dialog weather {
   button "Remove", 10, 163 30 27 11, disable
 
   box "Choose which information to display:", 11, 5 100 193 90
-  check "City", 12, 10 110 50 10
-  check "Country", 13, 10 120 50 10
-  check "Weather short", 14, 10 130 50 10
-  check "Weather long", 15, 10 140 50 10
-  check "Humidity", 16, 10 150 50 10
+  check "City", 12, 10 110 50 10, disable
+  check "Country", 13, 10 120 50 10, disable
+  check "Weather short", 14, 10 130 50 10, disable
+  check "Weather long", 15, 10 140 50 10, disable
+  check "Humidity", 16, 10 150 50 10, disable
 
-  check "Temperature", 17, 65 110 50 10
-  check "Temp. min.", 18, 65 120 50 10
-  check "Temp. max.", 19, 65 130 50 10
-  check "Pressure", 20, 65 140 50 10
-  check "Visibility", 21, 65 150 50 10
+  check "Temperature", 17, 65 110 50 10, disable
+  check "Temp. min.", 18, 65 120 50 10, disable
+  check "Temp. max.", 19, 65 130 50 10, disable
+  check "Pressure", 20, 65 140 50 10, disable
+  check "Visibility", 21, 65 150 50 10, disable
 
-  check "Wind speed", 22, 120 110 50 10
-  check "Wind degree", 23, 120 120 50 10
-  check "Sunrise", 24, 120 130 50 10
-  check "Sunset", 25, 120 140 50 10
-  check "Clouds", 26, 120 150 50 10
+  check "Wind speed", 22, 120 110 50 10, disable
+  check "Wind degree", 23, 120 120 50 10, disable
+  check "Sunrise", 24, 120 130 50 10, disable
+  check "Sunset", 25, 120 140 50 10, disable
+  check "Clouds", 26, 120 150 50 10, disable
 
-  radio "Kelvin", 27, 10 175 50 10, group
-  radio "Metric", 28, 65 175 50 10,
-  radio "Imperial", 29, 120 175 50 10,
+  radio "Kelvin", 27, 10 175 50 10, group disable
+  radio "Metric", 28, 65 175 50 10, disable
+  radio "Imperial", 29, 120 175 50 10, disable
   text "Unit format:", 30, 10 165 37 8
 
   button "OK", 100, 5 195 40 12, ok
