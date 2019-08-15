@@ -188,9 +188,10 @@ alias `weather {
   else {
     hadd pnp.weather $1 $2-
     write -s [ $+ [ $1 ] ] config\ $+ $hget(pnp,user) $+ \weather.dat $1-
-    _broadcastp _`set $1
+    _broadcastp _`weather $1
   }
 }
+alias _`weather hadd pnp.config $1 $read(config\ $+ $hget(pnp,user) $+ \weather.dat,nts,$1)
 ```
 
 
