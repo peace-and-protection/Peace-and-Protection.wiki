@@ -150,7 +150,7 @@ alias -l weather.setup {
   if (!$hget(pnp.config,weather.trigger)) `set weather.trigger !weather
 }
 alias -l weather.owm {
-  if ($istok(apiurl dunits pchar qstring ustring astring mstring istring kstring,$1,32)) goto $1
+  if ($istok(apiurl pchar qstring ustring astring mstring istring kstring,$1,32)) goto $1
   else return $null
   
   :apiurl | return http://api.openweathermap.org/data/2.5/weather
