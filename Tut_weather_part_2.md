@@ -156,7 +156,7 @@ alias -l weather.owm {
   :apiurl | return http://api.openweathermap.org/data/2.5/weather
   :pchar | return ?
   :qstring | return q=
-  :ustring | return &units
+  :ustring | return &units=
   :astring | return &appid=
   :mstring | return metric
   :istring | return imperial
