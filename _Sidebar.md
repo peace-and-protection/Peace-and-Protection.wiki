@@ -45,6 +45,7 @@
 * [Tutorial - Weather add-on Part 1](Tut_weather_part_1)
 * [Tutorial - Weather add-on Part 2](Tut_weather_part_2)
 * [Tutorial - Weather add-on Part 3](Tut_weather_part_3)
+* [Tutorial - Weather add-on Part 4](Tut_weather_part_4)
 
 ## MTS 
   * [MTS DRAFT 8.2 - VERSION 1.1](MTSDRAFT82)
