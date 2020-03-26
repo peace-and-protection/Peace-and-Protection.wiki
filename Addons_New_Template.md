@@ -244,51 +244,51 @@ merely recommended if you only need one script file.
 
 For your addon to work with PnP, it should use the following commands when
 appropriate.
-
+```
 /dispa [text]
 /disps [text]
 /disp [text]
-
+```
 Displays text to active (dispa) or status (disps) window using PnP's echo
 routines. /disp will display to whichever window is selected for showing
 CTCP/DNS/away events in configuration.
 
-/dispr [window] [text]
+`/dispr [window] [text]`
 
 Displays text to a specific window. Window can be -a or -s for
 active/status windows.
-
+```
 /disprc [#chan] [text]
 /disprn [nick] [text]
-
+```
 Displays text routed to a channel or query window. If the window is not
 open, it displays to active or status depending on settings. The channel or
 nickname will prefix the text in all circumstances. For example, /disprc
 #pnp test will show "[#pnp] test".
-
+```
 /disptc [window] [#chan] [text]
 /disptn [window] [#chan] [text]
-
+```
 Displays text in the "[#chan] text" or "[nick] text" format like the
 previous commands, but allows you to specify a specific window to display
 to. This window can be -a or -s for active or status. Allows you to display
 "[#chan] text" but force it to go to active, status, or another window,
 etc.
-
+```
 /dispa-div
 /disps-div
 /dispr-div [window]
-
+```
 Display PnP's line separator to a window. Doesn't display it if one is
 already there, so you can call this even if you're not sure if one was
 already displayed and they won't "double up".
 
-$:c1 $:c2 $:c3 $:c4 $:cerr
+`$:c1 $:c2 $:c3 $:c4 $:cerr`
 
 Returns the colors set in /theme, under PnP colors. c1 is the normal basic
 color used for pnp echos. These numbers do not include the Ctrl+K code.
 
-$:s(text) $:h(text) $:q(text) $:w(text) $:b(text) $:t(text)
+`$:s(text) $:h(text) $:q(text) $:w(text) $:b(text) $:t(text)`
 
 Various color identifiers. $:s is intended for single word/target
 highlighting- like a nickname, channel, or address. $:h is for longer text,
@@ -298,31 +298,31 @@ the /theme bold settings, so you should use this instead of hardcoding bold
 characters) $:t is intended for nickname targets specifically, and is
 basically a combination of $:s() and $:b() at the same time.
 
-$:*
+`$:*`
 
 Returns the prefix set in /theme.
 
-$:anp
+`$:anp`
 
 Returns [ network ] or [ network : nick ] (IE a network prefix) for the
 current $cid- But ONLY if $cid differs from $activecid. This is
 AUTOMATICALLY used in the above /disp aliases- only use this if you
 manually /echo something and want to show a prefix for another network.
-
+```
 /`set [name] [value]
 $hget(pnp.config,name)
-
+```
 Sets and retrieves PnP configuration items. Try to use addon-specific
 names, such as 'davemp3.setting'. You should use /`set, instead of /hadd,
 because this makes sure the setting is saved properly. Value is optional-
 an empty value will clear the setting.
 
-$_isbot(nick)
+`$_isbot(nick)`
 
 Returns true if PnP recognizes the given nickname as a services bot-
 NickServ, ChanServ, X, etc. (Only on the appropriate networks)
 
-/_whois.queue [nick] [display] [command]
+`/_whois.queue [nick] [display] [command]`
 
 This will perform a /whois on the given nickname, and call the given
 command when the whois is complete, with all data for that whois in the
@@ -332,7 +332,7 @@ the whois if you don't want it hidden. The hash items are named after MTS
 items- nick, address, realname, wserver, serverinfo, text (away msg), chan.
 If user was not found, 'error' will be set in the hash.
 
-/_q.userhost $_s2p(command1) $_s2p(command2) [nickname(s)]
+`/_q.userhost $_s2p(command1) $_s2p(command2) [nickname(s)]`
 
 This performs a /userhost on the nicknames (separate with spaces) and runs
 command1 for each result, or command2 for each result of 'no such user'.
@@ -341,30 +341,32 @@ can contain spaces) The commands should use &n to represent the nickname,
 &a for the address, &h for the here/away flag, and &i for the ircop flag.
 For an example, type-
 
-//_q.userhost $_s2p(Found: &n &a &h &i) $_s2p(Not found: &n) nickname
+`//_q.userhost $_s2p(Found: &n &a &h &i) $_s2p(Not found: &n) nickname`
 
 #### 5. PNP HASHES
 
 PnP makes the following hashes available at all times-
-
+```
 pnp- The pnp hash can be used to store small amounts of data. It is cleared
 on exit.
-
+```
+```
 pnp.[cid]- Data specific to a cid. For example, pnp.1 stores data for cid
 1. It is cleared on exit. Any items beginning with a hyphen are also
 cleared on connect/disconnect.
-
+```
+```
 pnp.config- See /`set, in commands, above.
-
+```
 #### 6. ADDING TO POPUP MENUS
 
 You can add popups normally using mIRC's menu prefix. However, if you have
 only a couple popup items, you can add them to the 'Misc' menu by using the
 PPA file data again. Just add a section of that menu's name. For example-
-
+```
 [query]
 1=Close:blah blah
-
+```
 This will add the 'Close' popup to the Misc. menu in query popups. The
 other titles are [nicklist], [channel], and [status]. It's recommended you
 use these if you only have one or two items to add, especially if they
@@ -378,7 +380,7 @@ the Addons -> submenu under menubar popups, under the addon's name.
 PnP sends a number of /signals (see mIRC help on signal events) that your
 script can detect.
 
-PNP.DRAGDROP [s|n] [window] [filename]
+`PNP.DRAGDROP [s|n] [window] [filename]`
 
 This is sent when a file is dropped on a channel/query/chat window. $1 is
 's' if shift was held, 'n' otherwise. 'window' will be =nick for chats.
@@ -387,21 +389,21 @@ file, it should /halt. Otherwise, it should just do nothing, or /return.
 Make sure your signal event uses the & prefix, or checks $halted, to avoid
 processing a file that another script already did.
 
-PNP.SELFPING [ticks] [duration]
+`PNP.SELFPING [ticks] [duration]`
 
 Sent when a self ping returns, with ticks in $1 and a verbose duration in
 $2-.
 
-PNP.STATUSOPEN [cid]
+`PNP.STATUSOPEN [cid]`
 
 Sent when a new status window opens. Note that this is NOT called for the
 first status window that is open when mIRC starts.
 
-PNP.STATUSCLOSE [cid]
+`PNP.STATUSCLOSE [cid]`
 
 Sent when a status window closes.
 
-PNP.SIGNON
+`PNP.SIGNON`
 
 Sent when ALL signon routines are complete and MOTD is finished, and all
 server settings are loaded. A services addon (nickserv, chanserv, etc.)
@@ -415,11 +417,11 @@ command /dcc queue, and are already used by PnP's XDCC and Sound addons.
 
 To send a file, simply use-
 
-/_send.dcc nickname filename
+`/_send.dcc nickname filename`
 
 Do not place the filename in quotes. The alias will return a value in
 $result, according to the result-
-
+```
 Returns -1 if user already has enough queued files
 Returns -2 if the entire queue is full
 Returns -3 if no queueing has been enabled
@@ -429,27 +431,27 @@ Returns -6 if file already currently being sent to user
 Returns 0 if file was immediately sent to user
 Returns n if file was queued (n is a positive number representing the
 position in the queue- 1 is the next file to go out, etc.)
-
+```
 The queue automatically follows nick changes and cleans up according to
 the user's preferences. Some other queue commands-
 
-/_cancel.dcc nickname
+`/_cancel.dcc nickname`
 
 This cancels all queued DCCs to a user, and returns the number cancelled
 in $result.
 
-$_count.dcc(nickname) or $_count.dcc
+`$_count.dcc(nickname) or $_count.dcc`
 
 Returns the total number of queued DCCs to a user, or all users if no
 nickname is given.
 
-$_pos.dcc(nickname)
+`$_pos.dcc(nickname)`
 
 Returns the position of the next queued DCC to a given user, in the queue.
-
+```
 $_cfgi(dccmaxsendone), $_cfgi(dccmaxsendall)
 $_cfgi(dccmaxqone), $_cfgi(dccmaxqall)
-
+```
 These let you retrieve the queue settings, returning the max sends to one
 user, max sends to all users, max queued files to one user, and max
 queued files to all users. If dccmaxqall is zero, queueing has been
@@ -470,33 +472,38 @@ It is copied directly from my development notes, so please forgive the
 formatting and sparse descriptions.
 
 HASHES
-
+```
 pnp.twhois.$cid
   collects whois data during a whois/whowas
-
+```
+```
 pnp.qwho
   stores who queue data
   
   $cid.$chan = cmd for a queued /who on a channel
-
+```
+```
 pnp.qwhois
   stores whois queue data
   
   $cid.$nick = window whois was performed from
-
+```
+```
 pnp.qdns
   stores dns queue data
   
   $cid.:$nick = for queueing a nick (unset on disconnect)
   $cid.$address = for queueing an address
-  
+```
+```
 pnp.quserhost
   stores userhost queue data
   
   $cid.$1 = numbered item in a connection's queue
   $cid.head = position of first item in a connection's queue (where new ones are added)
   $cid.tail = position of last item in a connection's queue
-  
+```
+```
 pnp.ping.$cid
   stores ping data
   
@@ -505,13 +512,15 @@ pnp.ping.$cid
   total.$chan = total ping time received (ticks)
   reply.$chan = total ping replies received
   avg.$chan = average ping time so far (ticks)
-  
+```
+```
 pnp.pingret.$cid.$chan
   retains ping data
   
   last = number of last line stored
   $1 = line of data
-
+```
+```
 pnp.$cid
   stores state data for a connection
   stuff unset on disconnect has name beginning with -hyphen
@@ -597,7 +606,8 @@ pnp.$cid
   -linesep.signon = 1 during signon to show a disps-div as soon as a servernotice/motd begins; 2 if already shown linesep but still waiting for MOTD (so we can intercept MOTDs without begin-of-MOTD raws)
   -waitingback = number of /backs we're waiting on before sending another away
   -waitingaway = an /away to send after we receive all queued /backs
-  
+```
+```
 pnp
   stores state data, non-connection specific
 
@@ -654,7 +664,8 @@ pnp
   qhelp.last = number of last box flashed
   qhelp.n.$1 = type of quickhelp box
   qhelp.$1 = coords of quickhelp box
-  
+```
+```
 pnp.config
   stores configuration data
 
@@ -744,13 +755,15 @@ pnp.config
   sound.maxmatch = max matches to send on a search
   bracket.left = left public bracket
   bracket.right = right public bracket
-
+```
+```
 pnp.recseen.$cid.$1
   stores recently seen channels, nicks, etc. for a connection
   $1 is a type
   each recent item is stored as it's own item; data varies by type
   item '*' stores list of recent items in order by name only
-  
+```
+```  
 pnp.flood.$cid
   stores PERSONAL flood counts for a connection
   any flood counters NOT in this hash need to be cleared manually (in /defld)
@@ -785,7 +798,8 @@ pnp.flood.$cid
   opme.$site = OPME cmds/related cmds
   spamremind.$site = reminded site for spam in past 30 sec
   spamremind = reminded users for spam in past 20 sec
-  
+```
+```  
 pnp.flood.$cid.$chan
   stores CHANNEL flood counters and related items
   created/flushed when you join, killed on part/kick
@@ -811,18 +825,22 @@ pnp.flood.$cid.$chan
   prot.misc = if this channel is being protected (misc)
   split.$nick = if nick was part of last split (as soon as a user from a split joins, all split users are cleared soon thereafter)
   xdcc.$site = XDCC request floods
-
+```
+```
 pnp.qcommand
   queues commands to prevent flooding
-
+```
+```
 pnp.about
   a few misc vars used while about dialog is open
-  
+```
+```
 pnp.kickstat
   kickstats
   item named after userid@address, slightly garbled
   data contains num kicks, num bans, address, kicker address, chan, ctime, reason
-  
+```
+```  
 pnp.startup
   startup queue
   
@@ -833,17 +851,20 @@ pnp.startup
   firsttime = true if first time
   errors = error count
   ddeskip = timer to skip dde
-  
+```
+```  
 pnp.dlgcolor.$dname
   stores dialog color items
   
   $did = color of did (0-16)
-  
+```
+```  
 pnp.nickcol.$cid.$chan
 pnp.nickflag.$cid.$chan
   stores nickname colors and color-related flags
   item is nickname
-  
+```
+```  
 pnp.window.$active
   custom window settings
   
@@ -857,14 +878,16 @@ pnp.window.$active
   position = recorded position
   default = default position
   onclose = alias to call when window closes
-  
+```
+```  
 pnp.lastseen.$network
   stores lastseen data for a network
   data = fulladdress ctime channel
   
   u$1 = userid lastseen
   n$1 = nickname lastseen
-  
+```
+```  
 pnp.xwconfig
   xwconfig dialog data
   not net/cid/chan specific because only one dialog can open at a time currently
@@ -887,7 +910,8 @@ pnp.xwconfig
   url = url
   init = if currently in process of opening dialog
   receiving = if currently receiving NOTICE data
-
+```
+```
 mts.load
 mts.edit
 mts.preview
@@ -898,9 +922,9 @@ pnp.events
 pnp.preview.theme
 pnp.preview.events
   Used in themeing for various purposes
-
+```
 TIMERS
-
+```
 .repjoin.$cid = repjoins for a connection
 .startup.resume = restarts startup on error
 .startup.ddeoops = fixes dde semaphor in case of error
@@ -935,9 +959,9 @@ TIMERS
 .config.msgpreview = shows msg preview in config dialog
 .startsaveini = saves ini after startup (30s) when starting a second profile
 .line.dance.$cid = runs queued cmds
-
+```
 SIGNALS
-
+```
 PNP.SELFPING <ticks> <duration...>
   called when a selfping returns
 PNP.STATUSOPEN <cid>
@@ -949,14 +973,16 @@ PNP.TRANSLATE <language>
   called after a translation finishes- regenerate popups, vars, theme events, reset #groups
   also called any other time pnp files are dynamically updated
 PNP.DRAGDROP [s|n] [window] [filename]
+```
   
 VARS
-
+```
 %=* = recent popup lists (not connection-specific)
 %.* = temp variables
 %:* = theme variables
 %<* = list of channel we're protecting on any cid anywhere (* if list would be too long)
-
+```
+```
 CONFIG\user\CONFIG.INI
   [cfg] is main section. Each entry is a configuration option-
   
@@ -1040,7 +1066,8 @@ CONFIG\user\CONFIG.INI
   dccqueuehide = t/f = true to hide dcc queue by default
   hidesplash = t/f = true to hide splash screen on startup
   topic.sep = separator used in /atopic (hidden setting)
-
+```
+```
 CHOPT
 
 Space seperated tokens, position defines setting
@@ -1062,7 +1089,8 @@ Settings 5-15 are 0 off 1 on
 13  Don't whois on join if away
 14  Show whois on join in channel
 15  Cycle for ops? (may be null for off also)
-
+```
+```
 CFLAGS
 
 Space seperated tokens, position defines setting
@@ -1150,5 +1178,5 @@ Values of 0 off 1+ on ? to use global default
 78  Bitch mode for serverops
 79  (unused)
 80  Halfop users immune
-
+```
 
