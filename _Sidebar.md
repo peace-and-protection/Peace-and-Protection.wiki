@@ -56,7 +56,6 @@
   * [Tips & tricks](TIPS_TRICKS)
 
 ## Support
-  * [Known issues](Known_issues)
   * [FAQ](https://github.com/solbu/Peace-and-Protection/wiki/FAQ)
   * [Bug Tracker](https://github.com/solbu/Peace-and-Protection/issues)
   * [Forum](https://www.kristshell.net/pnp/forum/)
