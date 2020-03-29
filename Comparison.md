@@ -42,5 +42,5 @@
 | Voting | N | Y | N | Y | N |
 | Winamp integration | N | Y | N | N | Y |
 
-\* Pai wrote an [email checker addon](https://github.com/acvxqs/PnPAddons320).
-\** Rudimentary sys info addon available [here](https://github.com/acvxqs/PnPAddons422).
+\* Pai wrote an [email checker addon](https://github.com/peace-and-protection/PnPAddons320).
+\** Rudimentary sys info addon available [here](https://github.com/peace-and-protection/PnPAddons422).
