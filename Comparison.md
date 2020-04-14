@@ -35,7 +35,7 @@
 | Support for ChanServ | Y | N | Y | N | N |
 | Support for NickServ | Y | Y | Y | Y | N |
 | Support for P bot (Netgamers) | Y | N | N | N | N |
-| Support for Q bot (Quakenet) | N | Y | Y | Y | N |
+| Support for Q bot (Quakenet) | N*** | Y | Y | Y | N |
 | Support for X bot (UnderNet) | Y | Y | Y | Y | N |
 | System Information | N** | Y | Y | Y | Y |
 | Themes | Y | Y | Y | Y | Y |
@@ -44,3 +44,5 @@
 
 \* Pai wrote an [email checker addon](https://github.com/peace-and-protection/PnPAddons320).
 \** Rudimentary sys info addon available [here](https://github.com/peace-and-protection/PnPAddons422).
+
+acvxqs wrote a [Q bot addon](https://github.com/peace-and-protection/PnPAddons422).
