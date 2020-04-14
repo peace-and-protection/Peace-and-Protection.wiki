@@ -1,10 +1,10 @@
 | **Core** | **PnP** | **nbs-irc** | **NoNameScript** | **Gamers.IRC** | **Invision** |
 |---|---|---|---|---|---|
-| Works with mIRC 7.43 | Y | Y | N | Y | Y |
-| Latest official version | 4.22.8 | 2.39 | 4.2.2 | 6.07 | 3.3 |
+| Works with mIRC 7.61 | Y | Y | N | Y | Y |
+| Latest official version | 4.22.9 | 2.39 | 4.2.2 | 6.10 | 3.3 |
 | Git? | GitHub | GitHub | N | N | N |
 | Installer, zip or both | zip | both | installer | installer | installer |
-| Size (MB) | 1.1 | 1.0 | 1.2 | 3.7 | 6.5 |
+| Size (MB) | 1.1 | 1.0 | 1.2 | 4.9 | 6.5 |
 | Addon functionality? | Y | N | N | Y | Y |
 | Translation support? | Y | N | N | Y | N |
 | **Support** |
