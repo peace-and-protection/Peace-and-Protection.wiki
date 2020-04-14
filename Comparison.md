@@ -45,4 +45,4 @@
 \* Pai wrote an [email checker addon](https://github.com/peace-and-protection/PnPAddons320).
 \** Rudimentary sys info addon available [here](https://github.com/peace-and-protection/PnPAddons422).
 
-acvxqs wrote a [Q bot addon](https://github.com/peace-and-protection/PnPAddons422).
+\*** acvxqs wrote a [Q bot addon](https://github.com/peace-and-protection/PnPAddons422).
