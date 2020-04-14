@@ -1,7 +1,7 @@
 | **Core** | **PnP** | **nbs-irc** | **NoNameScript** | **Gamers.IRC** | **Invision** |
 |---|---|---|---|---|---|
 | Works with mIRC 7.61 | Y | Y | N | Y | Y |
-| Latest official version | 4.22.9 | 2.39 | 4.2.2 | 6.10 | 3.3 |
+| Latest official version | 4.22.9 | 2.39 | 4.2.2 | 6.10 | 3.5.2.1 |
 | Git? | GitHub | GitHub | N | N | N |
 | Installer, zip or both | zip | both | installer | installer | installer |
 | Size (MB) | 1.1 | 1.0 | 1.2 | 4.9 | 6.5 |
