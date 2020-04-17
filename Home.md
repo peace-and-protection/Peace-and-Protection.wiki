@@ -20,7 +20,7 @@ Included, but not limited to:
 * Translation support: PnP is available in English, Türkçe (Turkish) and Nederlands (Dutch)
 
 #### Included addons
-* X / Z / P Bot support (Undernet, OZorg, Netgamers respectively; this can be adjusted in NETWFEAT.DAT. Q bot for QuakeNet is not supported!)
+* X / Z / P Bot support (Undernet, OZorg, Netgamers respectively; this can be adjusted in NETWFEAT.DAT)
 * Sound support
 * NickServ support
 * ChanServ support
