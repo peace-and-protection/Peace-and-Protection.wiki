@@ -31,21 +31,27 @@ Command to access dialog: `/theme 10`
 ![Theme10](http://i.imgur.com/qE4EcZR.png)
 
 Command to access dialog: `/theme 11`
+
 ![Theme11](http://i.imgur.com/9MWZb3i.png)
 
 Command to access dialog: `/theme 12`
+
 ![Theme12](http://i.imgur.com/SrkrCfH.png)
 
 Command to access dialog: `/theme 13` or `/soundcfg`
+
 ![Theme13](http://i.imgur.com/sR2x8N9.png)
 
 Command to access dialog: `/theme 15`
+
 ![Theme15](http://i.imgur.com/9b5SLEf.png)
 
 Command to access dialog: `/theme 16`
+
 ![Theme16](http://i.imgur.com/Fm8usyn.png)
 
 Command to access dialog: `/theme 17`
+
 ![Theme17](http://i.imgur.com/1dfb10w.png)
 
 
