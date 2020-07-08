@@ -1008,7 +1008,7 @@ Some things that have been brought up before and not used are:
 
 1. Fixed numerous typos, SELFNICK - NICKSELF, SELFKICK, etc. Also there were a couple instances of "send" left, they should have been "self." 
 2. Added quite a few more notes to chapter 11 , both for scripts, and for themes. Please read it to make sure you haven't made any of these common mistakes.
-3. Added <timestamp> and %::timestamp. Timestamp format is now on the appropriately named TimestampFormat line, and now Timestamp is simply ON or OFF. 
+3. Added \<timestamp\> and %::timestamp. Timestamp format is now on the appropriately named TimestampFormat line, and now Timestamp is simply ON or OFF. 
 4. MTSVersion is now 1.1 due to the <timestamp> addition.
 
 ### 8-20-2001: Draft 8.1 changes (Variant)
