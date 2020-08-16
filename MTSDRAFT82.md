@@ -1009,16 +1009,16 @@ Some things that have been brought up before and not used are:
 1. Fixed numerous typos, SELFNICK - NICKSELF, SELFKICK, etc. Also there were a couple instances of "send" left, they should have been "self." 
 2. Added quite a few more notes to chapter 11 , both for scripts, and for themes. Please read it to make sure you haven't made any of these common mistakes.
 3. Added \<timestamp\> and %::timestamp. Timestamp format is now on the appropriately named TimestampFormat line, and now Timestamp is simply ON or OFF. 
-4. MTSVersion is now 1.1 due to the <timestamp> addition.
+4. MTSVersion is now 1.1 due to the \<timestamp\> addition.
 
 ### 8-20-2001: Draft 8.1 changes (Variant)
 
-1. Typo <addres>s fixed in ultra.mts example theme
+1. Typo \<addres\>s fixed in ultra.mts example theme
 2. Standardized on "Self" instead of "Send" - no point in having both.. CtcpSelf now instead of CtcpSend, etc.
 
 ### 8-17-2001: Draft 8 changes (Variant)
 
-1. Fixed typos, <b1> to <c1> etc...
+1. Fixed typos, \<b1\> to \<c1\> etc...
 2. Few other small typos
 3. Added some wording in some places.
 4. Changed FontStatus to FontDefault
@@ -1030,7 +1030,7 @@ This draft is largely unchanged from draft 7, but it needed a few small tweaks h
 
 1. Some reformatting changes, not as extreme as blue-elf but should be a bit more readable now.
 2. Changed "ChanText" to "TextChan". Similar changes for all Text and Action events. All of the events have similar naming schemes now. 
-3. Changed %::comments to %:comments. Single-colon variables are those that do not have a corresponding <variable> code.
+3. Changed %::comments to %:comments. Single-colon variables are those that do not have a corresponding \<variable\> code.
 4. Moved sound support to it's own chapter, clarified it as optional, added some recommended events.
 5. Readded scheme support as it's own chapter, clarified it as optional.
 6. Themes must contain an [mts] line to allow scheme support to function properly. (even scripts/themes not using schemes should include this line.)
@@ -1093,12 +1093,12 @@ directory as supplemental files from another theme, due to possible naming confl
 2. Using "!Script " instead of "!Script:". (minor syntax change)
 3. Recommending $eval() for !Script lines. (to allow one-liners)
 4. Scripting notes added
-5. Using <var> instead of &var;. Added <gt> and <lt>.
-6. DNS <variables> and WHO/WHOIS/WHOWAS <variables> documented fully.
+5. Using \<var\> instead of &var;. Added \<gt\> and \<lt\>.
+6. DNS \<variables\> and WHO/WHOIS/WHOWAS \<variables\> documented fully.
 7. %::echo changed back to %:echo.
 8. WEBSITE item added.
-9. <cnick> added.
-10. Four generic colors- <c1> <c2> <c3> <c4> and corresponding BASECOLORS option added.
+9. \<cnick\> added.
+10. Four generic colors- \<c1\> \<c2\> \<c3\> \<c4\> and corresponding BASECOLORS option added.
 11. Added color schemes and renamed color-related items. Added NUMSCHEMES and SCHEME.n.
 12. RGBs are now all in one line.
 13. Removed FONT.CHAT, FONT.DQWINDOW. (use FONT.QUERY)
