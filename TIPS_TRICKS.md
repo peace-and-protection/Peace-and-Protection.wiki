@@ -40,3 +40,6 @@ Tip #7: Evan Greene created a mIRC/msl syntax highlighter and autocomplete for S
 (He includes a special thanks to pai's PnP)
 
 Our gratitude goes out to Evan for his work!
+
+## #8
+If you want to halt auto-connecting to servers when mIRC (+ PnP) starts up, hold the SHIFT key. 
