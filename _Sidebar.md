@@ -39,7 +39,7 @@
 
 ## Addons
 * [About addons](Addons_About)
-* [New addon template](Addons_New_Template)
+* [New addon template + Notes](Addons_New_Template)
 * [Example 1 - Hash Viewer](Addons_Simple_Hash_Viewer)
 * [Example 2 - StatBrag](Addons_StatBrag)
 * [Tutorial - Weather add-on Part 1](Tut_weather_part_1)
