@@ -108,25 +108,25 @@ As you can see Pai wraps the meta and configuration data pertaining to the file 
 
 ### Notes from the author(pai) as taken from webarchive/pairc.com
 
-[1. PPA file addon section](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#1-ppa-file-addon-section)
+[1. PPA file addon section](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#1-ppa-file-addon-section)
 
-[2. PPA file other section](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#2-ppa-file-other-sections)
+[2. PPA file other section](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#2-ppa-file-other-sections)
 
-[3. Combining the PPA file and the script](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#3-combining-the-ppa-file-and-the-script)
+[3. Combining the PPA file and the script](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#3-combining-the-ppa-file-and-the-script)
 
-[4. Common PnP commands](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#4-common-pnp-commands)
+[4. Common PnP commands](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#4-common-pnp-commands)
 
-[5. PnP hashes](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#5-pnp-hashes)
+[5. PnP hashes](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#5-pnp-hashes)
 
-[6. Adding to popup menus](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#6-adding-to-popup-menus)
+[6. Adding to popup menus](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#6-adding-to-popup-menus)
 
-[7. Signals](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#7-signals)
+[7. Signals](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#7-signals)
 
-[8. DCC queueing](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#8-dcc-queueing)
+[8. DCC queueing](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#8-dcc-queueing)
 
-[9. More...](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#9-more)
+[9. More...](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#9-more)
 
-[10. Reference](https://github.com/solbu/Peace-and-Protection/wiki/Addons_New_Template#10-reference)
+[10. Reference](https://github.com/Peace-and-Protection/Peace-and-Protection/wiki/Addons_New_Template#10-reference)
 
 #### 1. PPA FILE, [ADDON] SECTION
 
