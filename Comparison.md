@@ -30,7 +30,7 @@
 | Protections (Channel) | Y | Y | Y | Y | N |
 | Protections (Personal) | Y | Y | Y | Y | N |
 | Query / Spam blocker | Y | N | Y | Y | N |
-| RSS Newstickers | N | N | Y | N | N |
+| RSS Newstickers | N**** | N | Y | N | N |
 | Sound support | Y | Y | Y | Y | Y |
 | Support for ChanServ | Y | N | Y | N | N |
 | Support for NickServ | Y | Y | Y | Y | N |
@@ -43,6 +43,9 @@
 | Winamp integration | N | Y | N | N | Y |
 
 \* Pai wrote an [email checker addon](https://github.com/peace-and-protection/PnPAddons320).
+
 \** Rudimentary sys info addon available [here](https://github.com/peace-and-protection/PnPAddons422).
 
 \*** acvxqs wrote a [Q bot addon](https://github.com/peace-and-protection/PnPAddons422).
+
+\**** acvxqs wrote a [RSS manager addon](https://github.com/peace-and-protection/PnPAddons422)
