@@ -77,7 +77,7 @@ As you can see Pai wraps the meta and configuration data pertaining to the file 
 | url= | The webpage / home of the addon or author.
 | email= | Send support emails here.
 | id= | The internal ID of the addon.
-| ppver=4.22 | Set this to 4.22. If set below 4, then upon loading the addon, file addon320.mrc is loaded as well. See [Addon.mrc - L73](https://github.com/solbu/Peace-and-Protection/blob/master/script/addon.mrc#L73)
+| ppver=4.22 | Set this to 4.22. If set below 4, then upon loading the addon, file addon320.mrc is loaded as well. See [Addon.mrc - L73](https://github.com/Peace-and-Protection/Peace-and-Protection/blob/master/script/addon.mrc#L73)
 | config= | Specify alias for configuration.
 | help= | Specify alias for help.
 | unload= | This alias is run when the addon is uninstalled.
